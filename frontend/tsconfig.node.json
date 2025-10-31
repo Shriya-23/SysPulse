@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "types": [],
+    "allowJs": true,
+    "checkJs": false
+  },
+  "include": []
+}
+
